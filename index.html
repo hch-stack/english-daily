@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>每日一站 Daily Stop</title>
+<meta name="description" content="給臺灣國中生與高中生的每日英文學習網站：真實新聞改寫成四種程度的短文，搭配核心單字、語音朗讀、間隔複習與理解題。">
+<meta name="author" content="hgeoh">
+<meta property="og:title" content="每日一站 Daily Stop">
+<meta property="og:description" content="給臺灣國中生與高中生的每日英文學習網站：真實新聞改寫成四種程度的短文，搭配核心單字、語音朗讀、間隔複習與理解題。">
+<meta property="og:type" content="website">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@800&family=Lexend:wght@400;700&family=Andika&family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#today" aria-label="每日一站 首頁"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path d="M16 2c6 0 10.500 4.400 10.500 10.200C26.500 20 16 30 16 30S5.500 20 5.500 12.200C5.500 6.400 10 2 16 2z" fill="var(--pin)"/><path d="M11 9.500h10M11 13h10M11 16.500h6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg><b>每日一站</b></a>
+  <nav id="nav" aria-label="主選單"></nav>
+  <a class="purse" id="purse" href="#pal" hidden></a>
+  <a class="icon" id="info" href="#about" aria-label="設定與說明"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v5M12 8v.1" stroke="currentColor" stroke-width="2.500" stroke-linecap="round"/></svg></a>
+</header>
+<div id="note" role="status" hidden></div>
+<main id="main" tabindex="-1"><p class="wait">載入中…</p></main>
+<footer class="foot"><p><b>作者 hgeoh</b></p><p>短文由 AI 依新聞報導改寫，課堂使用前請核對。<a href="#about">來源與說明</a></p></footer>
+<div id="pop" role="dialog" aria-label="單字說明" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="pals.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,321 @@
+[
+{
+"id": "marathon",
+"date": "2026-12-20",
+"place": "臺北",
+"placeEn": "Taipei, Taiwan",
+"lat": 25.04,
+"lng": 121.56,
+"title": "臺北馬拉松冒雨開跑，女子組刷新賽會紀錄",
+"topic": "運動",
+"art": "運動",
+"lv": {
+"J1": [
+"Running in the Rain",
+75
+],
+"J2": [
+"A Record in the Rain",
+95
+],
+"S1": [
+"Rain Fails to Slow a Record Run",
+153
+],
+"S2": [
+"Cold Rain, Hot Pace: Taipei Marathon Sees New Course Record",
+179
+]
+}
+},
+{
+"id": "croc",
+"date": "2026-12-16",
+"place": "臺南",
+"placeEn": "Tainan, Taiwan",
+"lat": 23.06,
+"lng": 120.41,
+"title": "臺南鱷魚化石，可能是世界最古老的鹹水鱷",
+"topic": "動物",
+"art": "動物",
+"lv": {
+"J1": [
+"An Old Bone from Tainan",
+86
+],
+"J2": [
+"The Crocodile That Lived in Taiwan",
+128
+],
+"S1": [
+"Did the World's Oldest Saltwater Crocodile Live in Tainan?",
+149
+],
+"S2": [
+"One Broken Jaw, Many Open Questions",
+223
+]
+}
+},
+{
+"id": "reading",
+"date": "2026-12-14",
+"place": "桃園",
+"placeEn": "Taoyuan, Taiwan",
+"lat": 24.97,
+"lng": 121.19,
+"title": "短影音讓人分心？專家籲每天閱讀一小時",
+"topic": "教育",
+"art": "教育",
+"lv": {
+"J1": [
+"One Hour a Day",
+81
+],
+"J2": [
+"Put Down the Phone, Pick Up a Book",
+117
+],
+"S1": [
+"Can an Hour of Reading Beat the Scroll?",
+140
+],
+"S2": [
+"Deep Reading in an Age of Fifteen-Second Clips",
+204
+]
+}
+},
+{
+"id": "ijso",
+"date": "2026-12-09",
+"place": "索菲亞",
+"placeEn": "Sofia, Bulgaria",
+"lat": 42.7,
+"lng": 23.32,
+"title": "國際國中科學奧林匹亞：臺灣六人全數摘金",
+"topic": "科學",
+"art": "科學",
+"lv": {
+"J1": [
+"Six Students, Six Gold Medals",
+70
+],
+"J2": [
+"Taiwan's Young Scientists Shine",
+95
+],
+"S1": [
+"A Golden Week in Sofia",
+134
+],
+"S2": [
+"Six for Six: Taiwan's Clean Sweep at the Science Olympiad",
+177
+]
+}
+},
+{
+"id": "warmdec",
+"date": "2026-12-08",
+"place": "臺北",
+"placeEn": "Taipei, Taiwan",
+"lat": 25.04,
+"lng": 121.51,
+"title": "十二月連四天破 30 度，臺北站首見",
+"topic": "氣候",
+"art": "氣候",
+"lv": {
+"J1": [
+"A Hot December",
+68
+],
+"J2": [
+"Summer Weather in December",
+87
+],
+"S1": [
+"When December Feels Like July",
+173
+],
+"S2": [
+"Taipei's Four Days of Summer in December",
+217
+]
+}
+},
+{
+"id": "rainforest",
+"date": "2026-12-08",
+"place": "英國湖區",
+"placeEn": "Lake District, England",
+"lat": 54.35,
+"lng": -3.21,
+"title": "復育溫帶雨林，洪峰最多可降四成？",
+"topic": "環境",
+"art": "環境",
+"lv": {
+"J1": [
+"Trees That Drink the Rain",
+76
+],
+"J2": [
+"Can Forests Stop Floods?",
+115
+],
+"S1": [
+"Britain's Lost Rainforests May Help Fight Floods",
+170
+],
+"S2": [
+"Moss Against the Flood: What a Rainforest Model Can Tell Us",
+213
+]
+}
+},
+{
+"id": "roman",
+"date": "2026-12-07",
+"place": "舊金山",
+"placeEn": "San Francisco, USA",
+"lat": 37.77,
+"lng": -122.42,
+"title": "NASA 羅曼太空望遠鏡公布首批影像",
+"topic": "太空",
+"art": "太空",
+"lv": {
+"J1": [
+"New Eyes in the Sky",
+67
+],
+"J2": [
+"A Wide Look at Space",
+89
+],
+"S1": [
+"Roman Opens Its Eyes",
+145
+],
+"S2": [
+"A Hundred Hubbles in One Shot",
+179
+]
+}
+},
+{
+"id": "weta",
+"date": "2026-12-04",
+"place": "豪拉基灣",
+"placeEn": "Hauraki Gulf, New Zealand",
+"lat": -36.2,
+"lng": 175.08,
+"title": "紐西蘭巨沙螽重返野外，野放逾 1.1 萬隻",
+"topic": "動物",
+"art": "昆蟲",
+"lv": {
+"J1": [
+"A Very Big Insect",
+78
+],
+"J2": [
+"The Giant Insect Comes Back",
+101
+],
+"S1": [
+"Heavier Than a Mouse, Safer Than Before",
+162
+],
+"S2": [
+"The Long Road Home for the World's Heavyweight Insect",
+179
+]
+}
+},
+{
+"id": "sucker",
+"date": "2026-11-20",
+"place": "密蘇里河上游",
+"placeEn": "Upper Missouri River, USA",
+"lat": 47.8,
+"lng": -109.0,
+"title": "130 歲的魚：蒙大拿河流中的長壽冠軍",
+"topic": "動物",
+"art": "魚",
+"lv": {
+"J1": [
+"A Very Old Fish",
+81
+],
+"J2": [
+"Older Than Your Great-Grandparents",
+113
+],
+"S1": [
+"The Fish That Remembers the 1890s",
+176
+],
+"S2": [
+"A River of Centenarians",
+201
+]
+}
+},
+{
+"id": "gorilla",
+"date": "2026-11-16",
+"place": "拉馬干",
+"placeEn": "Ramat Gan, Israel",
+"lat": 32.05,
+"lng": 34.82,
+"title": "兩隻大猩猩疊羅漢，合作搆到高處樹葉",
+"topic": "動物",
+"art": "猩猩",
+"lv": {
+"J1": [
+"Two Smart Gorillas",
+70
+],
+"J2": [
+"A Living Ladder",
+102
+],
+"S1": [
+"Standing on the Shoulders of Gorillas",
+166
+],
+"S2": [
+"Cooperation Without Friendship",
+202
+]
+}
+},
+{
+"id": "turtle",
+"date": "2026-02-01",
+"place": "緬因州艾略特",
+"placeEn": "Eliot, Maine, USA",
+"lat": 43.15,
+"lng": -70.8,
+"title": "緬因州第一座烏龜隧道奏效",
+"topic": "環境",
+"art": "烏龜",
+"lv": {
+"J1": [
+"A Road for Turtles",
+69
+],
+"J2": [
+"The Turtle Tunnel",
+97
+],
+"S1": [
+"Why Did the Turtle Go Under the Road?",
+158
+],
+"S2": [
+"Small Culvert, Large Lesson",
+200
+]
+}
+}
+]
