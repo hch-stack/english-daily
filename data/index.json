@@ -1,5 +1,34 @@
 [
 {
+"id": "alishanevi",
+"date": "2026-12-22",
+"place": "嘉義",
+"placeEn": "Chiayi, Taiwan",
+"lat": 23.49,
+"lng": 120.45,
+"title": "阿里山林鐵新列車亮相，元旦起載客",
+"topic": "文化",
+"art": "環境",
+"lv": {
+"J1": [
+"A New Train to Alishan",
+98
+],
+"J2": [
+"New Train, Old Railway",
+129
+],
+"S1": [
+"A New Train Joins a Century-Old Mountain Line",
+180
+],
+"S2": [
+"An Old Timber Line Prepares for a New Arrival",
+237
+]
+}
+},
+{
 "id": "marathon",
 "date": "2026-12-20",
 "place": "臺北",
