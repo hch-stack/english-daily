@@ -58,6 +58,35 @@
 }
 },
 {
+"id": "montereybay",
+"date": "2026-12-18",
+"place": "加州蒙特雷灣",
+"placeEn": "Monterey Bay, USA",
+"lat": 36.8,
+"lng": -121.9,
+"title": "聖嬰暖水湧入，加州蒙特雷灣由綠轉藍",
+"topic": "環境",
+"art": "魚",
+"lv": {
+"J1": [
+"Green Water Turns Blue",
+99
+],
+"J2": [
+"The Bay That Changed Its Color",
+124
+],
+"S1": [
+"Why Did Monterey Bay Turn Blue?",
+162
+],
+"S2": [
+"When Green Turns to Blue: El Niño Reshapes a Bay",
+232
+]
+}
+},
+{
 "id": "croc",
 "date": "2026-12-16",
 "place": "臺南",
